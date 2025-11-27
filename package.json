@@ -1,0 +1,31 @@
+{
+  "name": "rag-chatbot",
+  "version": "1.0.0",
+  "description": "Production-ready RAG chatbot for document Q&A with PDF and video support",
+  "scripts": {
+    "setup": "python scripts/setup.py",
+    "start": "python scripts/start.py",
+    "build-kb": "python scripts/build_kb.py",
+    "transcribe": "python scripts/transcribe.py",
+    "test": "python tests/test_imports.py",
+    "clean": "make clean"
+  },
+  "keywords": [
+    "rag",
+    "chatbot",
+    "ai",
+    "gpt-4",
+    "openai",
+    "vector-database",
+    "chromadb",
+    "pdf-processing",
+    "video-transcription",
+    "semantic-search"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}

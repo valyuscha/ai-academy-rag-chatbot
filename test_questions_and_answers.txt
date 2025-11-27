@@ -1,0 +1,125 @@
+RAG Chatbot - Test Questions and Answers
+=========================================
+
+Test Date: 2025-11-27
+Database: Combined PDF (RAG_Intro.pdf) + Video Transcript (RAG_Intro_transcript.txt)
+Total Chunks Retrieved per Query: 15
+Context Limit: 8000 characters
+
+================================================================================
+
+QUESTION 1: What are the main stages of the RAG pipeline?
+--------------------------------------------------------------------------------
+
+Retrieved Chunks:
+- CHUNK 6 (Video Transcript)
+- CHUNK 13 (Video Transcript)
+- CHUNK 7 (Video Transcript)
+- CHUNK 12 (Video Transcript)
+- CHUNK 5 (Video Transcript)
+- CHUNK 10 (Video Transcript)
+- CHUNK 1 (PDF Page 7)
+- CHUNK 8 (Video Transcript)
+- CHUNK 0 (PDF Page 1)
+- CHUNK 11 (Video Transcript)
+- CHUNK 14 (Video Transcript)
+- CHUNK 9 (Video Transcript)
+- CHUNK 15 (Video Transcript)
+- CHUNK 3 (PDF Page 14)
+- CHUNK 2 (PDF Page 13)
+
+ANSWER:
+The main stages of the RAG pipeline include data preparation, pre-processing of 
+data which includes chunking, and storage of the data in a vector database. The 
+data input can come in various formats such as text, audio, video, or image. The 
+pipeline also includes a process of evaluation to test the quality and performance 
+of the system.
+
+================================================================================
+
+QUESTION 2: Why is hybrid search better than vector-only search?
+--------------------------------------------------------------------------------
+
+Retrieved Chunks:
+- CHUNK 12 (Video Transcript)
+- CHUNK 13 (Video Transcript)
+- CHUNK 11 (Video Transcript)
+- CHUNK 8 (Video Transcript)
+- CHUNK 10 (Video Transcript)
+- CHUNK 1 (PDF Page 7)
+- CHUNK 9 (Video Transcript)
+- CHUNK 7 (Video Transcript)
+- CHUNK 6 (Video Transcript)
+- CHUNK 2 (PDF Page 13)
+- CHUNK 14 (Video Transcript)
+- CHUNK 5 (Video Transcript)
+- CHUNK 4 (PDF Page 16)
+- CHUNK 0 (PDF Page 1)
+- CHUNK 15 (Video Transcript)
+
+ANSWER:
+The context suggests that a hybrid search, which combines vector and keyword 
+search, often provides better results than a vector-only search. This is likely 
+due to the fact that it takes into account both semantic relations (through 
+vector search) and specific terms (through keyword search), thus improving the 
+precision and relevance of the results.
+
+================================================================================
+
+QUESTION 3: What are the different chunking strategies?
+--------------------------------------------------------------------------------
+
+Retrieved Chunks:
+- CHUNK 10 (Video Transcript)
+- CHUNK 9 (Video Transcript)
+- CHUNK 1 (PDF Page 7)
+- CHUNK 8 (Video Transcript)
+- CHUNK 13 (Video Transcript)
+- CHUNK 12 (Video Transcript)
+- CHUNK 11 (Video Transcript)
+- CHUNK 7 (Video Transcript)
+- CHUNK 6 (Video Transcript)
+- CHUNK 5 (Video Transcript)
+- CHUNK 0 (PDF Page 1)
+- CHUNK 4 (PDF Page 16)
+- CHUNK 3 (PDF Page 14)
+- CHUNK 2 (PDF Page 13)
+- CHUNK 14 (Video Transcript)
+
+ANSWER:
+The different chunking strategies include fixed size, semantic, and recursive. 
+Fixed size splits the information into equal chunks with some overlap to preserve 
+context. Semantic focuses on the meaning in each part of the text and splits the 
+information based on that. Recursive splits the text based on sentences without 
+utilizing any machine learning or AI system.
+
+================================================================================
+
+QUESTION 4: What are RAG real world use cases?
+--------------------------------------------------------------------------------
+
+Retrieved Chunks:
+- CHUNK 11 (Video Transcript)
+- CHUNK 7 (Video Transcript)
+- CHUNK 1 (PDF Page 7)
+- CHUNK 12 (Video Transcript)
+- CHUNK 3 (PDF Page 14)
+- CHUNK 8 (Video Transcript)
+- CHUNK 0 (PDF Page 1)
+- CHUNK 2 (PDF Page 13)
+- CHUNK 6 (Video Transcript)
+- CHUNK 10 (Video Transcript)
+- CHUNK 4 (PDF Page 16)
+- CHUNK 14 (Video Transcript)
+- CHUNK 15 (Video Transcript)
+- CHUNK 5 (Video Transcript)
+- CHUNK 9 (Video Transcript)
+
+ANSWER:
+RAG real world use cases include AI chatbots which provide accurate answers from 
+internal knowledge bases such as support wikis. It's also used in systems for 
+indexing code bases for faster searches, and in systems requiring long context 
+reasoning. RAG is also used in systems for search and discovery where a 
+combination of keyword and vector search is used for better search results.
+
+================================================================================
